@@ -1,0 +1,178 @@
+/* Professional Color Theme: Dark Navy, Teal Accents, Clean Whites/Grays */
+:root {
+    --navy-dark: #0a1628;
+    --navy-medium: #1a2942;
+    --navy-light: #2d3e5f;
+    --teal-primary: #14b8a6;
+    --teal-light: #0052cc;
+    --teal-dark: #0d9488;
+    --white: #ffffff;
+    --gray-light: #f8fafc;
+    --gray-medium: #cbd5e1;
+    --gray-dark: #64748b;
+}
+
+header {
+    background: var(--navy-dark) !important;
+    border-bottom: 1px solid rgba(20, 184, 166, 0.2);
+}
+
+.common-hero {
+    background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-medium) 100%) !important;
+}
+
+.SDS-transforming {
+    background: var(--navy-medium) !important;
+    color: var(--white) !important;
+}
+
+.SDS-transforming .fw--B {
+    color: #0052cc !important;
+}
+
+.SDS-what-we-do {
+    background: var(--navy-dark) !important;
+    color: var(--white) !important;
+}
+
+.SDS-what-we-do hr {
+    border-color: rgba(20, 184, 166, 0.3) !important;
+}
+
+.SDS-what-we-do .c--Cgray2 {
+    color: var(--gray-medium) !important;
+}
+
+.SDS-commerce-experience {
+    background: var(--gray-light) !important;
+}
+
+.SDS-commerce-experience .h3 {
+    color: var(--navy-dark) !important;
+}
+
+.SDS-corporate {
+    background: var(--white) !important;
+}
+
+.SDS-corporate .h3 {
+    color: var(--navy-dark) !important;
+}
+
+.SDS-corporate .blck-number {
+    color: var(--teal-primary) !important;
+}
+
+.SDS-corporate .sec-heading {
+    color: var(--navy-dark) !important;
+}
+
+.enterprises-startups {
+    background: var(--navy-dark) !important;
+}
+
+.enterprises-startups .sec1 {
+    background: var(--navy-medium) !important;
+    border: 1px solid rgba(20, 184, 166, 0.2);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.enterprises-startups .sec1:hover {
+    border-color: var(--teal-primary);
+    transform: translateY(-5px);
+}
+
+.SDS-journey-leaders {
+    background: var(--gray-light) !important;
+}
+
+.SDS-journey-leaders .h3 {
+    color: var(--navy-dark) !important;
+}
+
+.SDS-journey-leaders .h5 {
+    color: var(--teal-primary) !important;
+}
+
+.SDS-real-impact {
+    background: var(--white) !important;
+}
+
+.SDS-real-impact .h3 {
+    color: var(--navy-dark) !important;
+}
+
+.SDS-real-impact .c--Cgray2 {
+    color: var(--gray-dark) !important;
+}
+
+.SDS-real-impact .badge {
+    background: var(--teal-primary) !important;
+    color: var(--white) !important;
+}
+
+.c2a {
+    background: var(--teal-primary) !important;
+    color: var(--white) !important;
+    border: 2px solid var(--teal-primary) !important;
+    transition: all 0.3s ease;
+}
+
+.c2a:hover {
+    background: var(--teal-dark) !important;
+    border-color: var(--teal-dark) !important;
+    transform: translateX(5px);
+}
+
+.c2a-org {
+    background: var(--teal-primary) !important;
+    border-color: var(--teal-primary) !important;
+}
+
+.c2a-org:hover {
+    background: #0052cc !important;
+    border-color: #0052cc !important;
+}
+
+.breadcrumb {
+    color: var(--gray-medium) !important;
+}
+
+.breadcrumb .c--Cwhite a {
+    color: #0052cc !important;
+}
+
+.c--Cwhite {
+    color: var(--white) !important;
+}
+
+.c--Cblack {
+    color: var(--navy-dark) !important;
+}
+
+.bg--Cblack {
+    background: var(--navy-dark) !important;
+}
+
+.bg--Cblue {
+    background: var(--teal-primary) !important;
+}
+
+.bg--Cgray5 {
+    background: var(--gray-light) !important;
+}
+
+.hvr-cta:hover {
+    background: rgba(20, 184, 166, 0.05);
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+ul li figure img[src*="arrow-forward"] {
+    filter: brightness(0) saturate(100%) invert(64%) sepia(48%) saturate(458%) hue-rotate(130deg) brightness(95%) contrast(92%);
+}
+
+.swiper-pagination-bullet-active {
+    background: var(--teal-primary) !important;
+}
