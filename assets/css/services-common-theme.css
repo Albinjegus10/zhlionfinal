@@ -36,8 +36,13 @@ header {
 
 
 /* What We Do / Deliver Section */
-.SDS-what-we-do, .bg--Cblue {
+.SDS-what-we-do {
     background: var(--navy-dark) !important;
+    color: var(--white) !important;
+}
+
+.bg--Cblue {
+    background: #0035F5 !important;
     color: var(--white) !important;
 }
 
